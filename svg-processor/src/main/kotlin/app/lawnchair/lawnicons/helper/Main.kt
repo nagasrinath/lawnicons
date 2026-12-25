@@ -19,7 +19,7 @@ package app.lawnchair.lawnicons.helper
 fun main(args: Array<String>) {
     val (svgDir, resDir, assetsDir) = args
     val appFilterFile = "$assetsDir/appfilter.xml"
-    val previousAppFilterFile = "$resDir/xml/appfilter_previous.xml"
+    val previousAppFilterFile = "$assetsDir/appfilter_previous.xml"
 
     // Convert svg to drawable in runtime
     SvgFilesProcessor.process(svgDir, "$resDir/drawable")
