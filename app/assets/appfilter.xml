@@ -56,6 +56,68 @@
   <calendar component="ComponentInfo{org.onekash.kashcal/org.onekash.kashcal.MainActivityDay29}" prefix="themed_icon_calendar_" name="KashCal" />
   <calendar component="ComponentInfo{org.onekash.kashcal/org.onekash.kashcal.MainActivityDay30}" prefix="themed_icon_calendar_" name="KashCal" />
   <calendar component="ComponentInfo{org.onekash.kashcal/org.onekash.kashcal.MainActivityDay31}" prefix="themed_icon_calendar_" name="KashCal" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_01}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_02}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_03}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_04}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_05}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_06}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_07}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_08}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_09}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_10}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_11}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_12}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_13}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_14}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_15}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_16}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_17}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_18}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_19}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_20}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_21}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_22}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_23}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_24}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_25}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_26}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_27}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_28}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_29}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_30}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_31}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_01}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_02}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_03}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_04}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_05}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_06}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_07}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_08}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_09}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_10}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_11}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_12}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_13}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_14}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_15}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_16}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_17}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_18}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_19}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_20}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_21}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_22}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_23}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_24}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_25}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_26}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_27}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_28}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_29}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_30}" prefix="themed_icon_calendar_" name="Calendula" />
+  <calendar component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_31}" prefix="themed_icon_calendar_" name="Calendula" />
   <!-- Static Calendars -->
   <item drawableIgnore="true" component="ComponentInfo{com.superb.launcher/com.calendar.schedule.taskapp.activities.SplashActivity}" drawable="themed_icon_calendar_31" name="Superb Launcher Calendar" />
   <item drawableIgnore="true" component="ComponentInfo{com.oplus.calendar/com.android.calendar.AllInOneActivity}" drawable="themed_icon_calendar_28" name="ColorOS Calendar" />
@@ -111,6 +173,68 @@
   <item drawableIgnore="true" component="ComponentInfo{org.onekash.kashcal/org.onekash.kashcal.MainActivityDay29}" drawable="themed_icon_calendar_29" name="KashCal" />
   <item drawableIgnore="true" component="ComponentInfo{org.onekash.kashcal/org.onekash.kashcal.MainActivityDay30}" drawable="themed_icon_calendar_30" name="KashCal" />
   <item drawableIgnore="true" component="ComponentInfo{org.onekash.kashcal/org.onekash.kashcal.MainActivityDay31}" drawable="themed_icon_calendar_31" name="KashCal" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_01}" drawable="themed_icon_calendar_1" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_02}" drawable="themed_icon_calendar_2" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_03}" drawable="themed_icon_calendar_3" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_04}" drawable="themed_icon_calendar_4" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_05}" drawable="themed_icon_calendar_5" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_06}" drawable="themed_icon_calendar_6" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_07}" drawable="themed_icon_calendar_7" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_08}" drawable="themed_icon_calendar_8" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_09}" drawable="themed_icon_calendar_9" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_10}" drawable="themed_icon_calendar_10" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_11}" drawable="themed_icon_calendar_11" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_12}" drawable="themed_icon_calendar_12" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_13}" drawable="themed_icon_calendar_13" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_14}" drawable="themed_icon_calendar_14" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_15}" drawable="themed_icon_calendar_15" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_16}" drawable="themed_icon_calendar_16" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_17}" drawable="themed_icon_calendar_17" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_18}" drawable="themed_icon_calendar_18" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_19}" drawable="themed_icon_calendar_19" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_20}" drawable="themed_icon_calendar_20" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_21}" drawable="themed_icon_calendar_21" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_22}" drawable="themed_icon_calendar_22" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_23}" drawable="themed_icon_calendar_23" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_24}" drawable="themed_icon_calendar_24" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_25}" drawable="themed_icon_calendar_25" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_26}" drawable="themed_icon_calendar_26" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_27}" drawable="themed_icon_calendar_27" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_28}" drawable="themed_icon_calendar_28" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_29}" drawable="themed_icon_calendar_29" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_30}" drawable="themed_icon_calendar_30" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDULA_31}" drawable="themed_icon_calendar_31" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_01}" drawable="themed_icon_calendar_1" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_02}" drawable="themed_icon_calendar_2" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_03}" drawable="themed_icon_calendar_3" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_04}" drawable="themed_icon_calendar_4" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_05}" drawable="themed_icon_calendar_5" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_06}" drawable="themed_icon_calendar_6" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_07}" drawable="themed_icon_calendar_7" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_08}" drawable="themed_icon_calendar_8" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_09}" drawable="themed_icon_calendar_9" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_10}" drawable="themed_icon_calendar_10" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_11}" drawable="themed_icon_calendar_11" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_12}" drawable="themed_icon_calendar_12" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_13}" drawable="themed_icon_calendar_13" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_14}" drawable="themed_icon_calendar_14" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_15}" drawable="themed_icon_calendar_15" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_16}" drawable="themed_icon_calendar_16" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_17}" drawable="themed_icon_calendar_17" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_18}" drawable="themed_icon_calendar_18" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_19}" drawable="themed_icon_calendar_19" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_20}" drawable="themed_icon_calendar_20" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_21}" drawable="themed_icon_calendar_21" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_22}" drawable="themed_icon_calendar_22" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_23}" drawable="themed_icon_calendar_23" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_24}" drawable="themed_icon_calendar_24" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_25}" drawable="themed_icon_calendar_25" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_26}" drawable="themed_icon_calendar_26" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_27}" drawable="themed_icon_calendar_27" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_28}" drawable="themed_icon_calendar_28" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_29}" drawable="themed_icon_calendar_29" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_30}" drawable="themed_icon_calendar_30" name="Calendula" />
+  <item drawableIgnore="true" component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DateIcon_CALENDAR_31}" drawable="themed_icon_calendar_31" name="Calendula" />
   <!-- Dynamic Clocks -->
   <dynamic-clock drawable="generic_clock" hourLayerIndex="1" minuteLayerIndex="2" secondLayerIndex="-1" defaultHour="0" defaultMinute="21" defaultSecond="0" />
   <!-- Lawnicons -->
@@ -3340,6 +3464,16 @@
   <item component="ComponentInfo{com.motorola.cn.calendar/com.motorola.cn.calendar.AllInOneActivity}" drawable="calendar" name="Calendar" />
   <item component="ComponentInfo{com.calendar.taskschedule/com.calendar.taskschedule.SplashActivity}" drawable="calendar" name="Calendar" />
   <item component="ComponentInfo{calendar.agenda.calendarplanner.agendaplanner/com.calendar.aurora.activity.SplashActivity}" drawable="calendar" name="Calendar Planner" />
+  <item component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.DefaultNameAlias}" drawable="calendula" name="Calendula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.CalendarNameAlias}" drawable="calendula" name="Calendula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.PlainIconAlias}" drawable="calendula" name="Calendula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.calendula/de.jeanlucmakiola.calendula.CalendarNamePlainIconAlias}" drawable="calendula" name="Calendula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.calendula.offline/de.jeanlucmakiola.calendula.DefaultNameAlias}" drawable="calendula" name="Calendula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.calendula.offline/de.jeanlucmakiola.calendula.CalendarNameAlias}" drawable="calendula" name="Calendula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.calendula.offline/de.jeanlucmakiola.calendula.PlainIconAlias}" drawable="calendula" name="Calendula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.calendula.offline/de.jeanlucmakiola.calendula.CalendarNamePlainIconAlias}" drawable="calendula" name="Calendula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.calendula.offline/de.jeanlucmakiola.calendula.ShortNameAlias}" drawable="calendula" name="Calendula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.calendula.offline/de.jeanlucmakiola.calendula.ShortNamePlainIconAlias}" drawable="calendula" name="Calendula" />
   <item component="ComponentInfo{com.gustavoas.calendarqst/com.gustavoas.calendarqst.SettingsActivity}" drawable="calentile" name="CalenTile" />
   <item component="ComponentInfo{com.gustavoas.calendarqst/com.gustavoas.calendarqst.activities.SettingsActivity}" drawable="calentile" name="CalenTile" />
   <item component="ComponentInfo{de.doen1el.calibreWebCompanion/de.doen1el.calibreWebCompanion.MainActivity}" drawable="calibre_web_companion" name="Calibre Web Companion" />
@@ -8793,6 +8927,7 @@
   <item component="ComponentInfo{xyz.zedler.patrick.grocy/xyz.zedler.patrick.grocy.activity.MainActivity}" drawable="grocy" name="Grocy" />
   <item component="ComponentInfo{xyz.zedler.patrick.grocy/xyz.zedler.patrick.grocy.activity.SplashActivity}" drawable="grocy" name="Grocy" />
   <item component="ComponentInfo{ai.x.grok/ai.x.grok.main.GrokActivity}" drawable="grok" name="Grok" />
+  <item component="ComponentInfo{ai.x.grok.bot/ai.x.grok.bot.MainActivity}" drawable="grok_bot" name="Grok Bot" />
   <item component="ComponentInfo{com.gronda.app/com.gronda.app.MainActivity}" drawable="gronda" name="Gronda" />
   <item component="ComponentInfo{com.easybrain.make.music/com.agminstruments.drumpadmachine.activities.SplashActivity}" drawable="groovepad" name="Groovepad" />
   <item component="ComponentInfo{com.easybrain.make.music/com.google.android.archive.ReactivateActivity}" drawable="groovepad" name="Groovepad" />
