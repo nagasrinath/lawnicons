@@ -10642,6 +10642,7 @@
   <item component="ComponentInfo{io.github.sds100.keymapper/io.github.sds100.keymapper.MainActivity}" drawable="key_mapper" name="Key Mapper" />
   <item component="ComponentInfo{io.github.sds100.keymapper/io.github.sds100.keymapper.mappings.assistant.DeviceAssistantActivity}" drawable="key_mapper" name="Key Mapper" />
   <item component="ComponentInfo{io.keybase.ossifrage/io.keybase.ossifrage.MainActivity}" drawable="keybase" name="Keybase" />
+  <item component="ComponentInfo{com.superartwork.keycaps/com.superartwork.keycaps.MainActivity}" drawable="generic_keyboard" name="Keyboard Beta" />
   <item component="ComponentInfo{com.illuminati.keyboardlauncher/com.illuminati.keyboardlauncher.MainActivity}" drawable="trebedit" name="Keyboard Launcher" />
   <item component="ComponentInfo{com.kunzisoft.keyboard.switcher/com.kunzisoft.keyboard.switcher.settings.PreferenceActivity}" drawable="keyboard_switcher" name="Keyboard Switcher" />
   <item component="ComponentInfo{com.artemchep.keyguard/com.artemchep.keyguard.android.MainActivity}" drawable="keyguard_for_bitwarden" name="Keyguard for Bitwarden" />
@@ -12364,6 +12365,7 @@
   <item component="ComponentInfo{com.android.mms/.ui.BootActivity}" drawable="messages" name="Messages" />
   <item component="ComponentInfo{com.android.mms/.ui.ConversationList}" drawable="messages" name="Messages" />
   <item component="ComponentInfo{com.android.mms/.ui.MmsTabActivity}" drawable="messages" name="Messages" />
+  <item component="ComponentInfo{com.anindra.messages/com.anindra.messages.MainActivity}" drawable="messages_phone_17" name="Messages" />
   <item component="ComponentInfo{com.messenger.sms.messages/com.messenger.sms.feature.main.SplashActivity}" drawable="messages_by_battery_stats_saver" name="Messages by Battery Stats Saver" />
   <item component="ComponentInfo{com.messages.sms.textingapp.ai.messaging/com.messages.sms.textingapp.ai.messaging.Ui.Activity.LanguageActivity}" drawable="messages_by_capital_active" name="Messages by Capital Active" />
   <item component="ComponentInfo{com.nhstudio.smsmessenger.iosmessages.messageiphone/com.nhstudio.smsmessenger.iosmessages.messageiphone.MainActivity}" drawable="messages_phone_17" name="Messages Phone 17" />
