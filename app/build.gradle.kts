@@ -36,7 +36,7 @@ android {
         applicationId = "app.lawnchair.lawnicons"
         minSdk = 26
         targetSdk = compileSdk
-        versionCode = 27
+        versionCode = 27 * 10_000 + (ciRunNumber.toIntOrNull() ?: 0)
         versionName = versionDisplayName
         vectorDrawables.useSupportLibrary = true
         buildConfigField("String", "COMMIT_HASH", "\"${buildCommit}\"")
