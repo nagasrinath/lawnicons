@@ -672,6 +672,10 @@
   <item component="ComponentInfo{es.aeat.dgc.mobile/es.aeat.dgc.mobile.ui.splash.SplashActivity}" drawable="agencia_tributaria" name="Agencia Tributaria" />
   <item component="ComponentInfo{es.aeat.dgc.mobile/es.aeat.dgc.mobile.presentation.activities.start.StartActivity}" drawable="agencia_tributaria" name="Agencia Tributaria" />
   <item component="ComponentInfo{saude.prefeitura.sp.gov.br.autoagendamento/crc64a97741fd0943fb9c.SplashActivity}" drawable="agenda_facil" name="Agenda Fácil" />
+  <item component="ComponentInfo{de.jeanlucmakiola.agendula/de.jeanlucmakiola.agendula.DefaultNameAlias}" drawable="agendula" name="Agendula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.agendula/de.jeanlucmakiola.agendula.TasksNameAlias}" drawable="agendula" name="Agendula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.agendula.offline/de.jeanlucmakiola.agendula.DefaultNameAlias}" drawable="agendula" name="Agendula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.agendula.offline/de.jeanlucmakiola.agendula.TasksNameAlias}" drawable="agendula" name="Agendula" />
   <item component="ComponentInfo{br.com.agfmais.android/br.com.agfmais.android.MainActivity}" drawable="agf" name="AGF" />
   <item component="ComponentInfo{com.and96.aggregator_news/com.and96.aggregator_news.MainActivity}" drawable="aggregator_news" name="Aggregator News" />
   <item component="ComponentInfo{br.com.agipag.app/br.com.agibank.pessoafisica.feature.splash.view.SplashActivity}" drawable="agibank" name="Agibank" />
@@ -1059,6 +1063,16 @@
   <item component="ComponentInfo{moe.geoxor.amethyst/moe.geoxor.amethyst.MainActivity}" drawable="amethyst_music_player" name="Amethyst Music Player" />
   <item component="ComponentInfo{com.americanexpress.android.acctsvcs.nl/com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity}" drawable="american_express_amex" name="Amex" />
   <item component="ComponentInfo{com.americanexpress.android.acctsvcs.at/com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity}" drawable="american_express_amex" name="Amex Österreich" />
+  <item component="ComponentInfo{de.jeanlucmakiola.amicula/de.jeanlucmakiola.amicula.DefaultAlias}" drawable="amicula" name="Amicula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.amicula/de.jeanlucmakiola.amicula.PlainIconAlias}" drawable="amicula" name="Amicula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.amicula/de.jeanlucmakiola.amicula.ContactsNameAlias}" drawable="amicula" name="Amicula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.amicula/de.jeanlucmakiola.amicula.ContactsNamePlainIconAlias}" drawable="amicula" name="Amicula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.amicula.offline/de.jeanlucmakiola.amicula.DefaultAlias}" drawable="amicula" name="Amicula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.amicula.offline/de.jeanlucmakiola.amicula.PlainIconAlias}" drawable="amicula" name="Amicula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.amicula.offline/de.jeanlucmakiola.amicula.ContactsNameAlias}" drawable="amicula" name="Amicula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.amicula.offline/de.jeanlucmakiola.amicula.ContactsNamePlainIconAlias}" drawable="amicula" name="Amicula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.amicula.offline/de.jeanlucmakiola.amicula.ShortNameAlias}" drawable="amicula" name="Amicula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.amicula.offline/de.jeanlucmakiola.amicula.ShortNamePlainIconAlias}" drawable="amicula" name="Amicula" />
   <item component="ComponentInfo{br.com.amil.beneficiarios/crc64a96f27a76d70e953.SplashActivity}" drawable="amil" name="Amil" />
   <item component="ComponentInfo{br.com.amil.beneficiarios/br.com.amil.uhg.MainActivity}" drawable="amil" name="Amil" />
   <item component="ComponentInfo{com.narvii.amino.master/com.narvii.master.MasterActivity}" drawable="amino" name="Amino" />
@@ -4397,6 +4411,10 @@
   <item component="ComponentInfo{com.bnyro.clock/com.bnyro.clock.ui.MainActivityDefault}" drawable="generic_clock" name="Clock You" />
   <item component="ComponentInfo{com.bnyro.clock/com.bnyro.clock.ui.MainActivityAlternative}" drawable="generic_clock" name="Clock You" />
   <item component="ComponentInfo{me.clockify.android/me.clockify.android.presenter.screens.main.MainActivity}" drawable="clockify" name="Clockify" />
+  <item component="ComponentInfo{de.jeanlucmakiola.clockula/de.jeanlucmakiola.clockula.BloomIconAlias}" drawable="clockula" name="Clockula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.clockula/de.jeanlucmakiola.clockula.PlainIconAlias}" drawable="clockula" name="Clockula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.clockula/de.jeanlucmakiola.clockula.BloomBrandAlias}" drawable="clockula" name="Clockula" />
+  <item component="ComponentInfo{de.jeanlucmakiola.clockula/de.jeanlucmakiola.clockula.PlainBrandAlias}" drawable="clockula" name="Clockula" />
   <item component="ComponentInfo{com.pengyou.cloneapp/com.pengyou.cloneapp.SplashActivity}" drawable="clone_app" name="Clone App" />
   <item component="ComponentInfo{com.pengyou.cloneapp/com.pengyou.cloneapp.hide.Splash}" drawable="generic_calculator_plus_minus_multi_equal" name="Clone App Calculator Icon" />
   <item component="ComponentInfo{com.srylain.CloneHero/com.unity3d.player.UnityPlayerActivity}" drawable="clone_hero" name="Clone Hero" />
@@ -9172,6 +9190,7 @@
   <item component="ComponentInfo{project.vivid.hex.bodhi/project.vivid.hex.bodhi.activities.support.tools.HexThemeShortcutsLauncherActivity}" drawable="hex_installer" name="Hex Installer" />
   <item component="ComponentInfo{project.vivid.hex.bodhi/project.vivid.hex.bodhi.activities.WelcomeActivity}" drawable="hex_installer" name="Hex Installer" />
   <item component="ComponentInfo{project.vivid.hex.bodhi/project.vivid.hex.sharedthemes.activities.ThemesShowcaseActivity}" drawable="hex_installer" name="Hex Installer" />
+  <item component="ComponentInfo{ly.anoma.hex.preview/ly.anoma.hex.MainActivity}" drawable="hex_preview" name="Hex Preview" />
   <item component="ComponentInfo{com.hexahealth.app/com.hexahealth.app.MainActivity}" drawable="hexahealth" name="HexaHealth" />
   <item component="ComponentInfo{com.basecamp.hey/com.basecamp.hey.main.MainActivity}" drawable="hey" name="HEY" />
   <item component="ComponentInfo{it.conad.mobileapp/it.conad.app.view.navigation.NavActivity}" drawable="heyconad" name="HeyConad" />
