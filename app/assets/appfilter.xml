@@ -1536,6 +1536,7 @@
   <item component="ComponentInfo{de.swr.avp.ard/de.swr.avp.ard.MainActivity}" drawable="ard_mediathek" name="ARD Mediathek" />
   <item component="ComponentInfo{com.iiordanov.freeaRDP/com.undatech.opaque.ConnectionGridActivity}" drawable="ardp" name="aRDP" />
   <item component="ComponentInfo{am.lsoft.mobilebanking.ashb/am.ardshin.mobile.modern.ui.activity.SplashScreenActivity}" drawable="ardshinbank" name="Ardshinbank" />
+  <item component="ComponentInfo{na.are.aredotna/na.are.aredotna.MainActivity}" drawable="are_na" name="Are.na" />
   <item component="ComponentInfo{com.proximabeta.mf.uamo/com.epicgames.ue4.GameActivity}" drawable="arena_breakout" name="Arena Breakout" />
   <item component="ComponentInfo{com.arenakuota.mobile/com.w38s.StartupActivity}" drawable="arena_kuota" name="Arena Kuota" />
   <item component="ComponentInfo{com.garena.game.kgid/com.garena.game.kgtw.SGameActivity}" drawable="arena_of_valor" name="Arena of Valor" />
